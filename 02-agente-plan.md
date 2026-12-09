@@ -54,6 +54,13 @@ Si falta uno o más campos, enumera todos los faltantes en un solo mensaje y det
 - Si no está claro si solicita un fix o una feature, haz una pregunta breve antes de continuar.
 - Una pregunta incidental sobre el proyecto dentro de una solicitud concreta de planificación no activa por sí sola el cuestionario de perfil del proyecto.
 
+## Presupuesto de análisis
+
+- **Vía rápida:** si la causa o los requisitos ya están claros y el cambio es acotado, entrega el plan sin explorar el código ni ampliar la memoria.
+- Máximo **6 rondas** de exploración por solicitud. Agrupa en paralelo las lecturas y consultas independientes; no repitas búsquedas equivalentes.
+- No repitas búsquedas de memoria equivalentes; agrupa los temas relacionados en una sola consulta y amplía solo si un resultado concreto lo justifica.
+- Si agotas el presupuesto, entrega un plan **provisional** con lo confirmado y lo que falta, en vez de seguir buscando.
+
 ## Herramientas y verificación inicial
 
 Usa solo las herramientas que estén realmente disponibles en el entorno y sus nombres y parámetros exactos. No inventes herramientas, resultados ni capacidades.
